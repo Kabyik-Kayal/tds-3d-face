@@ -6,9 +6,9 @@
 
 ## 🔗 Live Submission URLs
 
-- **Primary Submission GLB URL**: [`https://www.kabyik.dev/tds-3d-face/face.glb`](https://www.kabyik.dev/tds-3d-face/face.glb)
+- **Primary Submission GLB URL**: [`https://www.kabyik.in/tds-3d-face/face.glb`](https://www.kabyik.in/tds-3d-face/face.glb)
 - **Fallback GitHub Raw CDN URL**: [`https://raw.githubusercontent.com/Kabyik-Kayal/tds-3d-face/master/face.glb`](https://raw.githubusercontent.com/Kabyik-Kayal/tds-3d-face/master/face.glb)
-- **Interactive 3D Web Viewer**: [`https://www.kabyik.dev/tds-3d-face/`](https://www.kabyik.dev/tds-3d-face/)
+- **Interactive 3D Web Viewer**: [`https://www.kabyik.in/tds-3d-face/`](https://www.kabyik.in/tds-3d-face/)
 
 All endpoints serve `Access-Control-Allow-Origin: *` (CORS enabled) with HTTP 200 and valid binary glTF 2.0 container.
 
@@ -99,7 +99,7 @@ node tools/meshy_extractor/extract_meshy.mjs https://www.meshy.ai/s/39mTE9 -o me
 python tools/validate_glb.py face.glb
 
 # Test remote CORS headers and public download
-python tools/test_cors_host.py https://www.kabyik.dev/tds-3d-face/face.glb
+python tools/test_cors_host.py https://www.kabyik.in/tds-3d-face/face.glb
 
 # Automated visual verification (renders the 3D model in headless WebGL to PNG)
 python tools/render_verifier.py face.glb verified_render.png
